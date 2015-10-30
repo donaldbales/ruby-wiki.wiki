@@ -6,6 +6,7 @@ https://en.wikipedia.org/wiki/Ruby_(programming_language)
 * http://guides.rubygems.org/name-your-gem/
 * http://tosbourn.com/ruby-testing-and-documenting-best-practice/
 * http://korytegman.com/blogs/setup-your-mac-with-ruby-on-rails-with-best-practices
+* http://teotti.com/best-practices-releasing-semantic-versioned-ruby-libraries/
 
 ## Documentation
 * http://ruby-doc.org/
