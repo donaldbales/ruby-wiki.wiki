@@ -7,6 +7,7 @@ https://en.wikipedia.org/wiki/Ruby_(programming_language)
 * http://tosbourn.com/ruby-testing-and-documenting-best-practice/
 * http://korytegman.com/blogs/setup-your-mac-with-ruby-on-rails-with-best-practices
 * http://teotti.com/best-practices-releasing-semantic-versioned-ruby-libraries/
+* http://ruby.about.com/od/advancedruby/qt/quickexceptions.htm
 
 ## Documentation
 * http://ruby-doc.org/
