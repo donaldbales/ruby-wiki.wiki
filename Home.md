@@ -6,10 +6,22 @@ https://en.wikipedia.org/wiki/Ruby_(programming_language)
 * https://github.com/ruby
 * http://ruby-doc.com/docs/ProgrammingRuby/
 * https://devcenter.heroku.com/articles/getting-started-with-ruby#introduction
+* http://www.zenspider.com/Languages/Ruby/QuickRef.html
+* http://www.tutorialspoint.com/ruby/
+* http://shop.oreilly.com/category/browse-subjects/programming/ruby.do
+* https://practicingruby.com/
+* https://github.com/bbatsov/ruby-style-guide
+
+## Gems
+* https://rubygems.org/
+
+## IDEs
+* https://www.jetbrains.com/idea/features/ruby_rails.html
 
 ## Players
 * https://www.reddit.com/r/ruby/
 * http://rubycentral.org/
+* http://rubyweekly.com/
 * http://www.sitepoint.com/ruby/
 
 ## Flavors
