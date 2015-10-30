@@ -9,6 +9,7 @@ https://en.wikipedia.org/wiki/Ruby_(programming_language)
 
 ## Players
 * https://www.reddit.com/r/ruby/
+* http://rubycentral.org/
 * http://www.sitepoint.com/ruby/
 
 ## Flavors
