@@ -25,7 +25,8 @@ Rubinius is an implementation of Ruby designed for concurrency using native thre
 
 
 ##Threads
-
+* http://www.jstorimer.com/blogs/workingwithcode/8085491-nobody-understands-the-gil
+* http://yehudakatz.com/2010/08/14/threads-in-ruby-enough-already/
 * https://blog.engineyard.com/2013/ruby-concurrency
 * https://ninefold.com/blog/2014/11/25/threads/
 * http://www.sitepoint.com/threads-ruby/
