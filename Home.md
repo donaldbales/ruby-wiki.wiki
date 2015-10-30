@@ -32,3 +32,4 @@ Rubinius is an implementation of Ruby designed for concurrency using native thre
 * http://www.sitepoint.com/threads-ruby/
 * http://www.sitepoint.com/forking-ipc-ruby-part/
 * http://www.sitepoint.com/forking-ipc-ruby-part-ii/
+* https://bearmetal.eu/theden/how-do-i-know-whether-my-rails-app-is-thread-safe-or-not/
