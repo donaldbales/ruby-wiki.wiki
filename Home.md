@@ -1,6 +1,16 @@
 # Ruby
 https://en.wikipedia.org/wiki/Ruby_(programming_language)
 
+## Documentation
+* http://ruby-doc.org/
+* https://github.com/ruby
+* http://ruby-doc.com/docs/ProgrammingRuby/
+* https://devcenter.heroku.com/articles/getting-started-with-ruby#introduction
+
+## Players
+* https://www.reddit.com/r/ruby/
+* http://www.sitepoint.com/ruby/
+
 ## Flavors
 
 ### IronRuby
