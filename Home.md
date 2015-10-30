@@ -23,3 +23,6 @@ http://rubini.us/
 
 Rubinius is an implementation of Ruby designed for concurrency using native threads to run Ruby code on all the CPU cores.
 
+
+##Threads
+* https://ninefold.com/blog/2014/11/25/threads/
