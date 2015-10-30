@@ -4,6 +4,7 @@ https://en.wikipedia.org/wiki/Ruby_(programming_language)
 ## Best Practices
 * http://weblog.rubyonrails.org/2009/9/1/gem-packaging-best-practices/
 * http://guides.rubygems.org/name-your-gem/
+* http://tosbourn.com/ruby-testing-and-documenting-best-practice/
 
 ## Documentation
 * http://ruby-doc.org/
