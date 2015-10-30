@@ -1,6 +1,9 @@
 # Ruby
 https://en.wikipedia.org/wiki/Ruby_(programming_language)
 
+## Best Practices
+http://weblog.rubyonrails.org/2009/9/1/gem-packaging-best-practices/
+
 ## Documentation
 * http://ruby-doc.org/
 * https://github.com/ruby
