@@ -1,0 +1,16 @@
+# Ruby
+
+## Flavors
+
+### IronRuby
+IronRuby is an open-source implementation of the Ruby programming language which is tightly integrated with the .NET Framework. 
+
+### JRuby
+JRuby, an implementation of the Ruby programming language atop the Java Virtual Machine (JVM).
+
+### MRI
+Matz's Ruby Interpreter or Ruby MRI (also called CRuby) is the reference implementation of the Ruby programming language named after Ruby creator Yukihiro Matsumoto ("Matz").
+
+### Rubinius
+Rubinius is an implementation of Ruby designed for concurrency using native threads to run Ruby code on all the CPU cores.
+
